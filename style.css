@@ -49,8 +49,8 @@ body {
 
     /* Links */
 
-    a{
-
+    a:hover{
+        text-decoration: underline;
         color:blue;
         font-weight: bold;
     }
